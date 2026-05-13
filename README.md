@@ -27,9 +27,7 @@
 
 - 👤 Nome: **Luigy Costa**  
 - 🎂 Idade: **16 anos**  
-- 💻 Foco: **Desenvolvimento Front-End**  
-- ⚛️ Estudando: **React.js**  
-- 🎯 Objetivo: **Me tornar um desenvolvedor profissional**  
+- 💻 Foco: **Desenvolvimento Front-End**   
 
 ---
 
