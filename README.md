@@ -26,8 +26,6 @@ Tenho interesse em compreender não apenas como desenvolver aplicações, mas ta
 
 Grande parte do meu aprendizado acontece por meio de documentação oficial, projetos práticos e conteúdos técnicos em inglês.
 
-Atualmente busco minha primeira oportunidade profissional para continuar evoluindo como desenvolvedor e contribuir com projetos que gerem impacto.
-
 ---
 
 ## 🚀 Tecnologias
