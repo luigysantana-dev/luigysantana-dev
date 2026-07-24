@@ -122,12 +122,6 @@ API desenvolvida com **Node.js**, **Express** e **MongoDB**.
 
 ---
 
-## 💡 Filosofia
-
-> "Acredito que desenvolver software vai muito além de fazer um código funcionar. Gosto de entender como as tecnologias funcionam, escrever soluções organizadas e buscar evolução constante como desenvolvedor."
-
----
-
 ## 📫 Contato
 
 📧 **E-mail**
